@@ -1,0 +1,270 @@
+<mxStylesheet>
+	<add as="pool" extend="defaultVertex">
+		<add as="shape" value="swimlane"/>
+		<add as="spacingTop" value="5"/>
+		<add as="shadow" value="0"/>
+		<add as="fontSize" value="14"/>
+		<add as="fontStyle" value="1"/>
+		<add as="horizontal" value="0"/>
+	</add>
+	<add as="lane" extend="pool">
+		<add as="type" value="lane"/>
+	</add>
+	<add as="verticalPool" extend="pool">
+		<add as="horizontal" value="1"/>
+		<add as="gradientDirection" value="west"/>
+	</add>
+	<add as="verticalLane" extend="lane">
+		<add as="horizontal" value="1"/>
+		<add as="gradientDirection" value="west"/>
+	</add>
+	<add as="event" extend="defaultVertex">
+		<add as="shape" value="event"/>
+		<add as="perimeter" value="ellipsePerimeter"/>
+		<add as="verticalLabelPosition" value="bottom"/>
+		<add as="imageWidth" value="22"/>
+		<add as="imageHeight" value="22"/>
+	</add>
+	<add as="startEvent" extend="event">
+	</add>
+	<add as="startMultipleEvent" extend="startEvent">
+	</add>
+	<add as="startParallelMultipleEvent" extend="startEvent">
+	</add>
+	<add as="endEvent" extend="event">
+		<add as="strokeWidth" value="4"/>
+	</add>
+	<add as="endMultipleEvent" extend="endEvent">
+	</add>
+	<add as="intermediateEvent" extend="event">
+	</add>
+	<add as="intermediateMultipleEvent" extend="intermediateEvent">
+	</add>
+	<add as="intermediateMultipleThrowEvent" extend="intermediateEvent">
+	</add>
+	<add as="intermediateParallelMultipleEvent" extend="intermediateEvent">
+	</add>
+	<add as="activity" extend="defaultVertex">
+		<add as="rounded" value="1"/>
+	</add>
+	<add as="task" extend="activity">
+		<add as="shape" value="activity"/>
+	</add>
+	<add as="callTask" extend="task">
+		<add as="strokeWidth" value="3"/>
+	</add>
+	<add as="callProcess" extend="activity">
+		<add as="shape" value="subprocess"/>
+		<add as="strokeWidth" value="3"/>
+	</add>
+	<add as="subProcess" extend="activity">
+		<add as="shape" value="subprocess"/>
+		<add as="align" value="left"/>
+		<add as="verticalAlign" value="top"/>
+		<add as="spacingTop" value="5"/>
+		<add as="spacingLeft" value="15"/>
+	</add>
+	<add as="gateway" extend="defaultVertex">
+		<add as="shape" value="gateway"/>
+		<add as="perimeter" value="rhombusPerimeter"/>
+		<add as="verticalLabelPosition" value="bottom"/>
+		<add as="verticalAlign" value="top"/>
+	</add>
+	<add as="exclusiveGateway" extend="gateway">
+	</add>
+	<add as="exclusiveGatewayWithIndicator" extend="exclusiveGateway">
+	</add>
+	<add as="image">
+		<add as="shape" value="image"/>
+		<add as="type" value="image"/>
+		<add as="labelPosition" value="center"/>
+		<add as="verticalLabelPosition" value="bottom"/>
+		<add as="align" value="center"/>
+		<add as="verticalAlign" value="top"/>
+	</add>
+	<add as="association" extend="defaultEdge">
+		<add as="dashed" value="1"/>
+		<add as="edgeStyle" value="none"/>
+		<add as="startArrow" value="none"/>
+		<add as="endArrow" value="none"/>
+	</add>
+	<add as="conversationLink" extend="defaultEdge">
+		<add as="shape" value="conversationLink"/>
+		<add as="sourcePerimeterSpacing" value="3"/>
+		<add as="targetPerimeterSpacing" value="3"/>
+	</add>
+	<add as="messageFlow" extend="defaultEdge">
+		<add as="dashed" value="1"/>
+		<add as="elbow" value="horizontal"/>
+		<add as="startArrow" value="open_oval"/>
+		<add as="endArrow" value="open_block"/>
+	</add>
+	<add as="dataAssociation" extend="defaultEdge">
+		<add as="dashed" value="1"/>
+		<add as="startArrow" value="none"/>
+		<add as="endArrow" value="open"/>
+	</add>
+	<add as="compensationAssociation" extend="dataAssociation">
+	</add>
+	<add as="organizationFlow" extend="defaultEdge">
+		<add as="elbow" value="vertical"/>
+	</add>
+	<add as="message" extend="image">
+		<add as="type" value="message"/>
+		<add as="labelPosition" value="right"/>
+		<add as="verticalLabelPosition" value="middle"/>
+		<add as="align" value="left"/>
+		<add as="verticalAlign" value="middle"/>
+	</add>
+	<add as="initiatingMessage" extend="message">
+		<add as="init" value="1"/>
+		<add as="image" value="/org/yaoqiang/graph/shape/markers/message_initiating.png"/>
+	</add>	
+	<add as="nonInitiatingMessage" extend="message">
+		<add as="init" value="0"/>
+		<add as="image" value="/org/yaoqiang/graph/shape/markers/message_non_initiating.png"/>
+	</add>
+	<add as="organizationName" extend="defaultVertex">
+		<add as="shadow" value="0"/>
+		<add as="fillColor" value="#99FFFF"/>
+	</add>
+	<add as="organizationRoot" extend="image">
+		<add as="deletable" value="0"/>
+		<add as="image" value="/org/yaoqiang/bpmn/editor/images/marker_ldaproot.png"/>
+	</add>
+	<add as="organization" extend="image">
+		<add as="image" value="/org/yaoqiang/bpmn/editor/images/marker_company.png"/>
+	</add>
+	<add as="organizationalUnit" extend="image">
+		<add as="image" value="/org/yaoqiang/bpmn/editor/images/marker_organization.png"/>
+	</add>
+	<add as="organizationalRole" extend="image">
+		<add as="image" value="/org/yaoqiang/bpmn/editor/images/marker_role.gif"/>
+	</add>
+	<add as="groupOfNames" extend="image">
+		<add as="image" value="/org/yaoqiang/bpmn/editor/images/marker_group.png"/>
+	</add>
+	<add as="organizationalPerson" extend="image">
+		<add as="image" value="/org/yaoqiang/bpmn/editor/images/marker_user.png"/>
+	</add>
+	<add as="choreography" extend="activity">
+		<add as="shape" value="activity"/>
+		<add as="type" value="choreography"/>
+	</add>
+	<add as="subChoreography" extend="activity">
+		<add as="shape" value="activity"/>
+		<add as="type" value="sub_choreography"/>
+	</add>
+	<add as="choreographyTask" extend="defaultVertex">
+		<add as="shape" value="activity"/>
+		<add as="type" value="choreography_task"/>
+		<add as="shadow" value="0"/>
+	</add>
+	<add as="choreographySubprocess" extend="defaultVertex">
+		<add as="shape" value="subprocess"/>
+		<add as="type" value="choreography_subprocess"/>
+		<add as="shadow" value="0"/>
+	</add>
+	<add as="choreographyParticipant" extend="defaultVertex">
+		<add as="shape" value="participantBand"/>
+		<add as="verticalAlign" value="top"/>
+		<add as="spacingTop" value="5"/>
+		<add as="fillColor" value="#ababab"/>
+		<add as="gradientColor" value="#ababab"/>
+		<add as="border" value="1"/>
+	</add>
+	<add as="participantTop" extend="choreographyParticipant">
+		<add as="position" value="top"/>
+	</add>
+	<add as="participantBottom" extend="choreographyParticipant">
+		<add as="position" value="bottom"/>
+	</add>
+	<add as="participantAdditionalTop" extend="choreographyParticipant">
+		<add as="position" value="top"/>
+		<add as="border" value="0"/>
+	</add>
+	<add as="participantAdditionalBottom" extend="choreographyParticipant">
+		<add as="position" value="bottom"/>
+		<add as="border" value="0"/>
+	</add>
+	<add as="callChoreographyTask" extend="choreography">
+		<add as="call" value="1"/>
+	</add>
+	<add as="callChoreography" extend="subChoreography">
+		<add as="call" value="1"/>
+	</add>
+	<add as="conversation" extend="defaultVertex">
+		<add as="shape" value="conversationNode"/>
+		<add as="verticalLabelPosition" value="top"/>
+		<add as="verticalAlign" value="bottom"/>
+	</add>
+	<add as="subConversation" extend="conversation">
+		<add as="image" value="/org/yaoqiang/graph/shape/markers/subprocess.png"/>
+	</add>
+	<add as="callConversation" extend="conversation">
+		<add as="call" value="1"/>
+		<add as="strokeWidth" value="3"/>
+	</add>
+	<add as="callCollaboration" extend="subConversation">
+		<add as="call" value="1"/>
+		<add as="strokeWidth" value="3"/>
+	</add>
+	<add as="annotation" extend="defaultVertex">
+		<add as="shape" value="annotation"/>
+		<add as="align" value="left"/>
+	</add>
+	<add as="dataObject" extend="defaultVertex">
+		<add as="shape" value="dataobject"/>
+		<add as="verticalLabelPosition" value="bottom"/>
+		<add as="verticalAlign" value="top"/>
+	</add>
+	<add as="group" extend="defaultVertex">
+		<add as="shape" value="group"/>
+		<add as="rounded" value="1"/>
+		<add as="shadow" value="0"/>
+		<add as="align" value="right"/>
+		<add as="verticalAlign" value="top"/>
+		<add as="spacingTop" value="-15"/>
+		<add as="spacingRight" value="10"/>
+		<add as="dashed" value="1"/>
+		<add as="dashPattern" value="2,10,20,10"/>
+	</add>
+	<add as="dataStore" extend="defaultVertex">
+		<add as="shape" value="datastore"/>
+		<add as="verticalLabelPosition" value="bottom"/>
+		<add as="verticalAlign" value="top"/>
+	</add>
+	<add as="drgElement" extend="defaultVertex">
+		<add as="whiteSpace" value="wrap"/>
+	</add>
+	<add as="decision" extend="drgElement">
+	</add>
+	<add as="businessKnowledgeModel" extend="drgElement">
+		<add as="shape" value="businessKnowledgeModel"/>
+	</add>
+	<add as="knowledgeSource" extend="drgElement">
+		<add as="shape" value="knowledgeSource"/>
+		<add as="verticalAlign" value="top"/>
+		<add as="spacingTop" value="10"/>
+	</add>
+	<add as="inputData" extend="drgElement">
+		<add as="shape" value="inputData"/>
+		<add as="rounded" value="1"/>
+	</add>
+	<add as="requirement" extend="defaultEdge">
+		<add as="edgeStyle" value="none"/>
+	</add>
+	<add as="informationRequirement" extend="requirement">
+	</add>
+	<add as="knowledgeRequirement" extend="requirement">
+		<add as="dashed" value="1"/>
+		<add as="startArrow" value="none"/>
+		<add as="endArrow" value="open"/>
+	</add>
+	<add as="authorityRequirement" extend="requirement">
+		<add as="dashed" value="1"/>
+		<add as="startArrow" value="none"/>
+		<add as="endArrow" value="oval"/>
+		<add as="endSize" value="5"/>
+	</add>
+</mxStylesheet>

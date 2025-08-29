@@ -1,0 +1,47 @@
+Bundle-Version: 6.2.0
+Bundle-Name: Yaoqiang BPMN Editor
+Bundle-SymbolicName: org.yaoqiang.bpmn.editor
+Bundle-Description: an Open Source BPMN 2.0 Modeler
+Bundle-Category: application
+Bundle-ContactAddress: blenta@126.com
+Bundle-Copyright: Copyright (C) 2009-2025 Shi Yaoqiang(blenta@126.com)
+Bundle-DocURL: http://bpmn.sourceforge.net/
+Bundle-License: http://opensource.org/licenses/GPL-3.0
+
+Bundle-Activator: org.yaoqiang.bpmn.editor.Activator
+Service-Component: *
+
+Private-Package: \
+	org.yaoqiang.bpmn.editor,\
+	org.yaoqiang.bpmn.editor.utils,\
+	org.yaoqiang.bpmn.editor.actions,\
+	org.yaoqiang.bpmn.editor.diagram,\
+	org.yaoqiang.bpmn.editor.menus,\
+	org.yaoqiang.bpmn.editor.panels.bpmn,\
+	org.yaoqiang.bpmn.editor.panels.bpmn.ext,\
+	org.yaoqiang.bpmn.editor.panels.data,\
+	org.yaoqiang.bpmn.editor.panels.editor,\
+	org.yaoqiang.bpmn.editor.panels.ls,\
+	org.yaoqiang.bpmn.editor.tasks,\
+	org.yaoqiang.bpmn.editor.views.navigator,\
+	org.yaoqiang.bpmn.editor.views.properties,\
+	org.yaoqiang.bpmn.editor.views.properties.editor,\
+	org.yaoqiang.bpmn.editor.resources,\
+	org.yaoqiang.bpmn.editor.resources.db.*,\
+	org.yaoqiang.bpmn.editor.resources.odt,\
+	org.yaoqiang.bpmn.editor.resources.icons,\
+	org.yaoqiang.bpmn.editor.resources.icons.artifacts,\
+	org.yaoqiang.bpmn.editor.resources.icons.nodes,\
+	org.yaoqiang.bpmn.editor.resources.icons.elements
+	
+Import-Package: \
+	org.yaoqiang.model.bpmn.resources.patterns,\
+	*
+	
+Export-Package: \
+	org.yaoqiang.bpmn.editor.panels,\
+	org.yaoqiang.bpmn.editor.views,\
+	org.yaoqiang.bpmn.editor.views.palette
+	
+-sources: false
+-removeheaders Private-Package,Bnd-LastModified,Tool

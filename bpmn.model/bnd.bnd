@@ -1,0 +1,16 @@
+Bundle-Version: 6.1.0
+Bundle-Name: BPMN 2.0 Model
+Bundle-SymbolicName: org.yaoqiang.bpmn.model
+Bundle-Description: BPMN 2.0 Model Java Library
+Bundle-Category: library
+Bundle-ContactAddress: blenta@126.com
+Bundle-Copyright: Copyright (C) 2009-2025 Shi Yaoqiang(blenta@126.com)
+Bundle-DocURL: http://bpmn.sourceforge.net/
+Bundle-License: http://opensource.org/licenses/GPL-3.0
+
+
+Export-Package: org.yaoqiang.model*
+
+-sources false
+-sourcepath src/bpmn/java,src/dmn/java,src/wsdl/java,src/xml/java
+-removeheaders Private-Package,Bnd-LastModified,Tool

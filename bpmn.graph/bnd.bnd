@@ -1,0 +1,27 @@
+Bundle-Version: 6.2.0
+Bundle-Name: BPMN 2.0 Graph
+Bundle-SymbolicName: org.yaoqiang.bpmn.graph
+Bundle-Description: BPMN 2.0 Graph Java Library
+Bundle-Category: library
+Bundle-ContactAddress: blenta@126.com
+Bundle-Copyright: Copyright (C) 2009-2025 Shi Yaoqiang(blenta@126.com)
+Bundle-DocURL: http://bpmn.sourceforge.net/
+Bundle-License: http://opensource.org/licenses/GPL-3.0
+
+Import-Package: org.yaoqiang.model.bpmn.resources.patterns;resolution:="optional",\
+	com.inet.jortho;resolution:="optional",\
+	*
+Export-Package: \
+	com.mxgraph.*,\
+	org.yaoqiang.graph.*,\
+	org.yaoqiang.bpmn.graph.*,\
+	org.yaoqiang.dmn.graph.*
+
+Main-Class: org.yaoqiang.bpmn.graph.view.BPMNGraph
+Class-Path: org.yaoqiang.asaf.jar org.yaoqiang.bpmn.model.jar
+
+Private-Package: org.yaoqiang.graph
+Bundle-Activator: org.yaoqiang.graph.Activator
+
+-sources: false
+-removeheaders Private-Package,Bnd-LastModified,Tool
